@@ -7,13 +7,13 @@
 Summary:	HTML::BBCode - Perl extension for converting BBcode to HTML
 Summary(pl.UTF-8):	HTML::BBcode - rozszerzenie Perla do konwersji kodu BBcode na HTML
 Name:		perl-HTML-BBCode
-Version:	2.06
-Release:	2
+Version:	2.07
+Release:	1
 # same as perl
 License:	GPL v1+ or Artistic
 Group:		Development/Languages/Perl
 Source0:	http://www.cpan.org/modules/by-module/%{pdir}/%{pdir}-%{pnam}-%{version}.tar.gz
-# Source0-md5:	03a3d80848402bb82bdd8fb443a718e8
+# Source0-md5:	54a4acc8509f3edeae4b604cfa13d2a9
 URL:		http://search.cpan.org/dist/HTML-BBCode/
 BuildRequires:	perl-devel >= 1:5.8.0
 BuildRequires:	rpm-perlprov >= 4.1-13
